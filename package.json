@@ -1,0 +1,35 @@
+{
+  "name": "mlkh",
+  "version": "1.0.0",
+  "description": "مشروع Node.js بسيط يحتوي على صفحة تسجيل مستخدم جديد وصفحة تسجيل دخول، مع ربط قاعدة بيانات (SQLite) باستخدام Express وEJS وSequelize.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "production": "NODE_ENV=production node index.js",
+    "deploy": "./deploy.sh",
+    "backup": "cp database.sqlite database_backup_$(date +%Y%m%d_%H%M%S).sqlite",
+    "sync-uploads": "./sync-uploads.sh",
+    "backup-from-server": "./backup-from-server.sh",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.10.0",
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^2.2.0",
+    "dotenv": "^16.5.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "iconv-lite": "^0.7.0",
+    "multer": "^2.0.1",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

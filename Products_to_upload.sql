@@ -1,0 +1,1 @@
+INSERT OR REPLACE INTO "Products" ("id", "name", "description", "price", "discountPrice", "stock", "category", "externalLink", "image", "images", "status", "createdAt", "updatedAt", "userId") VALUES ('25', 'عسل حر', 'تلبب نلرى', '200', '150', '', '', '', '', '[]', 'approved', '2025-08-14 13:39:36.529 +00:00', '2025-09-05 14:39:06.173 +00:00', NULL);

@@ -1,0 +1,729 @@
+Executing (default): SELECT name FROM sqlite_master WHERE type='table' AND name='Users';
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT 0, `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT 0, `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Users`);
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): PRAGMA foreign_key_list(`Users`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Users_backup` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users_backup` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users`;
+Executing (default): DROP TABLE `Users`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Users` (`id` INTEGER PRIMARY KEY, `username` VARCHAR(255) NOT NULL UNIQUE, `password` VARCHAR(255) NOT NULL, `storeName` VARCHAR(255), `phone` VARCHAR(255), `email` VARCHAR(255), `facebook` VARCHAR(255), `instagram` VARCHAR(255), `whatsapp` VARCHAR(255), `website` VARCHAR(255), `avatar` VARCHAR(255), `cover` VARCHAR(255), `storeDescription` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `role` VARCHAR(255) DEFAULT 'seller', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `subscriptionType` VARCHAR(255) DEFAULT 'paid', `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `plainPassword` VARCHAR(255));
+Executing (default): INSERT INTO `Users` SELECT `id`, `username`, `password`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `status`, `role`, `createdAt`, `updatedAt`, `subscriptionType`, `storeRating`, `storeRatingCount`, `plainPassword` FROM `Users_backup`;
+Executing (default): DROP TABLE `Users_backup`;
+Executing (default): PRAGMA INDEX_LIST(`Users`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Users_1`)
+Executing (default): SELECT name FROM sqlite_master WHERE type='table' AND name='Products';
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT 0, `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT 0, `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Products`);
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): PRAGMA foreign_key_list(`Products`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Products_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`) ON DELETE SET NULL ON UPDATE CASCADE);
+Executing (default): INSERT INTO `Products_backup` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products`;
+Executing (default): DROP TABLE `Products`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Products` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `description` TEXT, `price` FLOAT NOT NULL, `discountPrice` FLOAT, `stock` INTEGER DEFAULT '0', `category` VARCHAR(255), `externalLink` VARCHAR(255), `image` VARCHAR(255), `images` TEXT, `status` VARCHAR(255) DEFAULT 'pending', `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`) ON DELETE SET NULL ON UPDATE CASCADE);
+Executing (default): INSERT INTO `Products` SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products_backup`;
+Executing (default): DROP TABLE `Products_backup`;
+Executing (default): PRAGMA INDEX_LIST(`Products`)
+Executing (default): SELECT name FROM sqlite_master WHERE type='table' AND name='Orders';
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`));
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Orders`);
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): PRAGMA foreign_key_list(`Orders`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders_backup` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`) ON DELETE SET NULL ON UPDATE CASCADE);
+Executing (default): INSERT INTO `Orders_backup` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders`;
+Executing (default): DROP TABLE `Orders`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Orders` (`id` INTEGER PRIMARY KEY, `orderNumber` VARCHAR(255) UNIQUE, `customerName` VARCHAR(255), `customerPhone` VARCHAR(255), `customerEmail` VARCHAR(255), `customerAddress` VARCHAR(255), `totalAmount` FLOAT, `status` VARCHAR(255) DEFAULT 'new', `lastContact` DATETIME, `trackingNumber` VARCHAR(255), `shippingCompany` VARCHAR(255), `shippingUrl` VARCHAR(255), `cancelReason` VARCHAR(255), `deliveredAt` DATETIME, `returnStatus` VARCHAR(255), `returnNote` VARCHAR(255), `productId` INTEGER NOT NULL, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER REFERENCES `Users` (`id`) ON DELETE SET NULL ON UPDATE CASCADE);
+Executing (default): INSERT INTO `Orders` SELECT `id`, `orderNumber`, `customerName`, `customerPhone`, `customerEmail`, `customerAddress`, `totalAmount`, `status`, `lastContact`, `trackingNumber`, `shippingCompany`, `shippingUrl`, `cancelReason`, `deliveredAt`, `returnStatus`, `returnNote`, `productId`, `createdAt`, `updatedAt`, `userId` FROM `Orders_backup`;
+Executing (default): DROP TABLE `Orders_backup`;
+Executing (default): PRAGMA INDEX_LIST(`Orders`)
+Executing (default): PRAGMA INDEX_INFO(`sqlite_autoindex_Orders_1`)
+Executing (default): SELECT name FROM sqlite_master WHERE type='table' AND name='Reviews';
+Executing (default): PRAGMA TABLE_INFO(`Reviews`);
+Executing (default): PRAGMA foreign_key_list(`Reviews`)
+Executing (default): PRAGMA INDEX_LIST(`Reviews`)
+Executing (default): PRAGMA foreign_key_list(`Reviews`)
+Executing (default): PRAGMA TABLE_INFO(`Reviews`);
+Executing (default): PRAGMA INDEX_LIST(`Reviews`)
+Executing (default): PRAGMA foreign_key_list(`Reviews`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Reviews_backup` (`id` INTEGER PRIMARY KEY, `productId` INTEGER NOT NULL, `rating` INTEGER NOT NULL, `comment` VARCHAR(255), `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Reviews_backup` SELECT `id`, `productId`, `rating`, `comment`, `createdAt`, `updatedAt` FROM `Reviews`;
+Executing (default): DROP TABLE `Reviews`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Reviews` (`id` INTEGER PRIMARY KEY, `productId` INTEGER NOT NULL, `rating` INTEGER NOT NULL, `comment` VARCHAR(255), `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Reviews` SELECT `id`, `productId`, `rating`, `comment`, `createdAt`, `updatedAt` FROM `Reviews_backup`;
+Executing (default): DROP TABLE `Reviews_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Reviews`);
+Executing (default): PRAGMA INDEX_LIST(`Reviews`)
+Executing (default): PRAGMA foreign_key_list(`Reviews`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Reviews_backup` (`id` INTEGER PRIMARY KEY, `productId` INTEGER NOT NULL, `rating` INTEGER NOT NULL, `comment` VARCHAR(255), `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Reviews_backup` SELECT `id`, `productId`, `rating`, `comment`, `createdAt`, `updatedAt` FROM `Reviews`;
+Executing (default): DROP TABLE `Reviews`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Reviews` (`id` INTEGER PRIMARY KEY, `productId` INTEGER NOT NULL, `rating` INTEGER NOT NULL, `comment` VARCHAR(255), `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Reviews` SELECT `id`, `productId`, `rating`, `comment`, `createdAt`, `updatedAt` FROM `Reviews_backup`;
+Executing (default): DROP TABLE `Reviews_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Reviews`);
+Executing (default): PRAGMA INDEX_LIST(`Reviews`)
+Executing (default): PRAGMA foreign_key_list(`Reviews`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Reviews_backup` (`id` INTEGER PRIMARY KEY, `productId` INTEGER NOT NULL, `rating` INTEGER NOT NULL, `comment` VARCHAR(255), `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Reviews_backup` SELECT `id`, `productId`, `rating`, `comment`, `createdAt`, `updatedAt` FROM `Reviews`;
+Executing (default): DROP TABLE `Reviews`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Reviews` (`id` INTEGER PRIMARY KEY, `productId` INTEGER NOT NULL, `rating` INTEGER NOT NULL, `comment` VARCHAR(255), `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Reviews` SELECT `id`, `productId`, `rating`, `comment`, `createdAt`, `updatedAt` FROM `Reviews_backup`;
+Executing (default): DROP TABLE `Reviews_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Reviews`);
+Executing (default): PRAGMA INDEX_LIST(`Reviews`)
+Executing (default): PRAGMA foreign_key_list(`Reviews`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Reviews_backup` (`id` INTEGER PRIMARY KEY, `productId` INTEGER NOT NULL, `rating` INTEGER NOT NULL, `comment` VARCHAR(255), `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Reviews_backup` SELECT `id`, `productId`, `rating`, `comment`, `createdAt`, `updatedAt` FROM `Reviews`;
+Executing (default): DROP TABLE `Reviews`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Reviews` (`id` INTEGER PRIMARY KEY, `productId` INTEGER NOT NULL, `rating` INTEGER NOT NULL, `comment` VARCHAR(255), `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Reviews` SELECT `id`, `productId`, `rating`, `comment`, `createdAt`, `updatedAt` FROM `Reviews_backup`;
+Executing (default): DROP TABLE `Reviews_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Reviews`);
+Executing (default): PRAGMA INDEX_LIST(`Reviews`)
+Executing (default): PRAGMA foreign_key_list(`Reviews`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Reviews_backup` (`id` INTEGER PRIMARY KEY, `productId` INTEGER NOT NULL, `rating` INTEGER NOT NULL, `comment` VARCHAR(255), `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Reviews_backup` SELECT `id`, `productId`, `rating`, `comment`, `createdAt`, `updatedAt` FROM `Reviews`;
+Executing (default): DROP TABLE `Reviews`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Reviews` (`id` INTEGER PRIMARY KEY, `productId` INTEGER NOT NULL, `rating` INTEGER NOT NULL, `comment` VARCHAR(255), `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Reviews` SELECT `id`, `productId`, `rating`, `comment`, `createdAt`, `updatedAt` FROM `Reviews_backup`;
+Executing (default): DROP TABLE `Reviews_backup`;
+Executing (default): PRAGMA INDEX_LIST(`Reviews`)
+Executing (default): SELECT name FROM sqlite_master WHERE type='table' AND name='Badges';
+Executing (default): PRAGMA TABLE_INFO(`Badges`);
+Executing (default): PRAGMA foreign_key_list(`Badges`)
+Executing (default): PRAGMA INDEX_LIST(`Badges`)
+Executing (default): PRAGMA foreign_key_list(`Badges`)
+Executing (default): PRAGMA TABLE_INFO(`Badges`);
+Executing (default): PRAGMA INDEX_LIST(`Badges`)
+Executing (default): PRAGMA foreign_key_list(`Badges`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges_backup` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges_backup` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges`;
+Executing (default): DROP TABLE `Badges`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges_backup`;
+Executing (default): DROP TABLE `Badges_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Badges`);
+Executing (default): PRAGMA INDEX_LIST(`Badges`)
+Executing (default): PRAGMA foreign_key_list(`Badges`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges_backup` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges_backup` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges`;
+Executing (default): DROP TABLE `Badges`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges_backup`;
+Executing (default): DROP TABLE `Badges_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Badges`);
+Executing (default): PRAGMA INDEX_LIST(`Badges`)
+Executing (default): PRAGMA foreign_key_list(`Badges`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges_backup` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges_backup` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges`;
+Executing (default): DROP TABLE `Badges`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges_backup`;
+Executing (default): DROP TABLE `Badges_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Badges`);
+Executing (default): PRAGMA INDEX_LIST(`Badges`)
+Executing (default): PRAGMA foreign_key_list(`Badges`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges_backup` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges_backup` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges`;
+Executing (default): DROP TABLE `Badges`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges_backup`;
+Executing (default): DROP TABLE `Badges_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Badges`);
+Executing (default): PRAGMA INDEX_LIST(`Badges`)
+Executing (default): PRAGMA foreign_key_list(`Badges`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges_backup` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges_backup` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges`;
+Executing (default): DROP TABLE `Badges`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges_backup`;
+Executing (default): DROP TABLE `Badges_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Badges`);
+Executing (default): PRAGMA INDEX_LIST(`Badges`)
+Executing (default): PRAGMA foreign_key_list(`Badges`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges_backup` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT 0, `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges_backup` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges`;
+Executing (default): DROP TABLE `Badges`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT 0, `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges_backup`;
+Executing (default): DROP TABLE `Badges_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Badges`);
+Executing (default): PRAGMA INDEX_LIST(`Badges`)
+Executing (default): PRAGMA foreign_key_list(`Badges`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges_backup` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`) ON DELETE NO ACTION ON UPDATE CASCADE, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges_backup` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges`;
+Executing (default): DROP TABLE `Badges`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`) ON DELETE NO ACTION ON UPDATE CASCADE, `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges_backup`;
+Executing (default): DROP TABLE `Badges_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Badges`);
+Executing (default): PRAGMA INDEX_LIST(`Badges`)
+Executing (default): PRAGMA foreign_key_list(`Badges`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges_backup` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges_backup` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges`;
+Executing (default): DROP TABLE `Badges`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges_backup`;
+Executing (default): DROP TABLE `Badges_backup`;
+Executing (default): PRAGMA TABLE_INFO(`Badges`);
+Executing (default): PRAGMA INDEX_LIST(`Badges`)
+Executing (default): PRAGMA foreign_key_list(`Badges`)
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges_backup` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges_backup` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges`;
+Executing (default): DROP TABLE `Badges`;
+Executing (default): CREATE TABLE IF NOT EXISTS `Badges` (`id` INTEGER PRIMARY KEY, `title` VARCHAR(255), `description` VARCHAR(255), `color` VARCHAR(255), `icon` VARCHAR(255), `storeRating` FLOAT DEFAULT '0', `storeRatingCount` INTEGER DEFAULT '0', `userId` INTEGER NOT NULL REFERENCES `Users` (`id`), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `Badges` SELECT `id`, `title`, `description`, `color`, `icon`, `storeRating`, `storeRatingCount`, `userId`, `createdAt`, `updatedAt` FROM `Badges_backup`;
+Executing (default): DROP TABLE `Badges_backup`;
+Executing (default): PRAGMA INDEX_LIST(`Badges`)
+Executing (default): SELECT name FROM sqlite_master WHERE type='table' AND name='ContactMessages';
+Executing (default): PRAGMA TABLE_INFO(`ContactMessages`);
+Executing (default): PRAGMA foreign_key_list(`ContactMessages`)
+Executing (default): PRAGMA INDEX_LIST(`ContactMessages`)
+Executing (default): PRAGMA foreign_key_list(`ContactMessages`)
+Executing (default): PRAGMA TABLE_INFO(`ContactMessages`);
+Executing (default): PRAGMA INDEX_LIST(`ContactMessages`)
+Executing (default): PRAGMA foreign_key_list(`ContactMessages`)
+Executing (default): CREATE TABLE IF NOT EXISTS `ContactMessages_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `email` VARCHAR(255) NOT NULL, `message` TEXT NOT NULL, `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `ContactMessages_backup` SELECT `id`, `name`, `email`, `message`, `createdAt`, `updatedAt` FROM `ContactMessages`;
+Executing (default): DROP TABLE `ContactMessages`;
+Executing (default): CREATE TABLE IF NOT EXISTS `ContactMessages` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `email` VARCHAR(255) NOT NULL, `message` TEXT NOT NULL, `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `ContactMessages` SELECT `id`, `name`, `email`, `message`, `createdAt`, `updatedAt` FROM `ContactMessages_backup`;
+Executing (default): DROP TABLE `ContactMessages_backup`;
+Executing (default): PRAGMA TABLE_INFO(`ContactMessages`);
+Executing (default): PRAGMA INDEX_LIST(`ContactMessages`)
+Executing (default): PRAGMA foreign_key_list(`ContactMessages`)
+Executing (default): CREATE TABLE IF NOT EXISTS `ContactMessages_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `email` VARCHAR(255) NOT NULL, `message` TEXT NOT NULL, `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `ContactMessages_backup` SELECT `id`, `name`, `email`, `message`, `createdAt`, `updatedAt` FROM `ContactMessages`;
+Executing (default): DROP TABLE `ContactMessages`;
+Executing (default): CREATE TABLE IF NOT EXISTS `ContactMessages` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `email` VARCHAR(255) NOT NULL, `message` TEXT NOT NULL, `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `ContactMessages` SELECT `id`, `name`, `email`, `message`, `createdAt`, `updatedAt` FROM `ContactMessages_backup`;
+Executing (default): DROP TABLE `ContactMessages_backup`;
+Executing (default): PRAGMA TABLE_INFO(`ContactMessages`);
+Executing (default): PRAGMA INDEX_LIST(`ContactMessages`)
+Executing (default): PRAGMA foreign_key_list(`ContactMessages`)
+Executing (default): CREATE TABLE IF NOT EXISTS `ContactMessages_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `email` VARCHAR(255) NOT NULL, `message` TEXT NOT NULL, `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `ContactMessages_backup` SELECT `id`, `name`, `email`, `message`, `createdAt`, `updatedAt` FROM `ContactMessages`;
+Executing (default): DROP TABLE `ContactMessages`;
+Executing (default): CREATE TABLE IF NOT EXISTS `ContactMessages` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `email` VARCHAR(255) NOT NULL, `message` TEXT NOT NULL, `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `ContactMessages` SELECT `id`, `name`, `email`, `message`, `createdAt`, `updatedAt` FROM `ContactMessages_backup`;
+Executing (default): DROP TABLE `ContactMessages_backup`;
+Executing (default): PRAGMA TABLE_INFO(`ContactMessages`);
+Executing (default): PRAGMA INDEX_LIST(`ContactMessages`)
+Executing (default): PRAGMA foreign_key_list(`ContactMessages`)
+Executing (default): CREATE TABLE IF NOT EXISTS `ContactMessages_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `email` VARCHAR(255) NOT NULL, `message` TEXT NOT NULL, `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `ContactMessages_backup` SELECT `id`, `name`, `email`, `message`, `createdAt`, `updatedAt` FROM `ContactMessages`;
+Executing (default): DROP TABLE `ContactMessages`;
+Executing (default): CREATE TABLE IF NOT EXISTS `ContactMessages` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `email` VARCHAR(255) NOT NULL, `message` TEXT NOT NULL, `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `ContactMessages` SELECT `id`, `name`, `email`, `message`, `createdAt`, `updatedAt` FROM `ContactMessages_backup`;
+Executing (default): DROP TABLE `ContactMessages_backup`;
+Executing (default): PRAGMA TABLE_INFO(`ContactMessages`);
+Executing (default): PRAGMA INDEX_LIST(`ContactMessages`)
+Executing (default): PRAGMA foreign_key_list(`ContactMessages`)
+Executing (default): CREATE TABLE IF NOT EXISTS `ContactMessages_backup` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `email` VARCHAR(255) NOT NULL, `message` TEXT NOT NULL, `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `ContactMessages_backup` SELECT `id`, `name`, `email`, `message`, `createdAt`, `updatedAt` FROM `ContactMessages`;
+Executing (default): DROP TABLE `ContactMessages`;
+Executing (default): CREATE TABLE IF NOT EXISTS `ContactMessages` (`id` INTEGER PRIMARY KEY, `name` VARCHAR(255) NOT NULL, `email` VARCHAR(255) NOT NULL, `message` TEXT NOT NULL, `createdAt` DATETIME, `updatedAt` DATETIME NOT NULL);
+Executing (default): INSERT INTO `ContactMessages` SELECT `id`, `name`, `email`, `message`, `createdAt`, `updatedAt` FROM `ContactMessages_backup`;
+Executing (default): DROP TABLE `ContactMessages_backup`;
+Executing (default): PRAGMA INDEX_LIST(`ContactMessages`)
+✅ Database synced successfully!
+Executing (default): SELECT `id`, `username`, `password`, `plainPassword`, `storeName`, `phone`, `email`, `facebook`, `instagram`, `whatsapp`, `website`, `avatar`, `cover`, `storeDescription`, `role`, `status`, `subscriptionType`, `storeRating`, `storeRatingCount`, `createdAt`, `updatedAt` FROM `Users` AS `User` WHERE `User`.`username` = 'ajdad';
+✅ مستخدم الإدارة ajdad موجود بالفعل.
+Executing (default): SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products` AS `Product` WHERE (`Product`.`userId` IS NULL OR `Product`.`userId` = '' OR `Product`.`userId` = 0) AND `Product`.`name` LIKE '%فاسية%';
+Executing (default): UPDATE `Products` SET `userId`=$1,`updatedAt`=$2 WHERE `id` = $3
+Executing (default): SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products` AS `Product` WHERE (`Product`.`userId` IS NULL OR `Product`.`userId` = '' OR `Product`.`userId` = 0) AND `Product`.`name` LIKE '%صحة%';
+Executing (default): SELECT `id`, `name`, `description`, `price`, `discountPrice`, `stock`, `category`, `externalLink`, `image`, `images`, `status`, `createdAt`, `updatedAt`, `userId` FROM `Products` AS `Product` WHERE (`Product`.`userId` IS NULL OR `Product`.`userId` = '' OR `Product`.`userId` = 0) AND `Product`.`name` LIKE '%جداد%';
+تقرير ربط المنتجات: [ { id: 22, name: 'سرغينة فاسية مخزنية', userId: 2 } ]
+✅ تم ربط 1 منتج بالتجار المناسبين.
+🚀 Server running on port 1993
+📱 Dashboard: http://localhost:1993/dashboard

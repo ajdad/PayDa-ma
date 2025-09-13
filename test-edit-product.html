@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار تعديل المنتج</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .test-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .test-result {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        .info { background: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px 5px;
+        }
+        button:hover { background: #0056b3; }
+        .product-item {
+            background: #f8f9fa;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #e9ecef;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🧪 اختبار تدفق تعديل المنتجات</h1>
+        
+        <h2>الاختبارات المتاحة:</h2>
+        <button onclick="testProductAPI()">جلب قائمة المنتجات</button>
+        <button onclick="testEditProductData()">اختبار جلب بيانات منتج للتعديل</button>
+        <button onclick="simulateEditProduct()">محاكاة تعديل منتج</button>
+        <button onclick="checkConsoleForErrors()">فحص console للأخطاء</button>
+        
+        <h2>النتائج:</h2>
+        <div id="test-results"></div>
+        
+        <h2>قائمة المنتجات:</h2>
+        <div id="products-list"></div>
+    </div>
+
+    <script>
+        function addResult(type, message) {
+            const resultsDiv = document.getElementById('test-results');
+            const resultDiv = document.createElement('div');
+            resultDiv.className = `test-result ${type}`;
+            resultDiv.innerHTML = `[${new Date().toLocaleTimeString()}] ${message}`;
+            resultsDiv.appendChild(resultDiv);
+            resultsDiv.scrollTop = resultsDiv.scrollHeight;
+        }
+
+        async function testProductAPI() {
+            try {
+                const response = await fetch('http://localhost:1993/api/products', {
+                    credentials: 'include' // للتأكد من إرسال session cookies
+                });
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    addResult('success', `✅ تم جلب ${data.products ? data.products.length : 0} منتج`);
+                    
+                    // عرض المنتجات
+                    const productsList = document.getElementById('products-list');
+                    if (data.products && data.products.length > 0) {
+                        productsList.innerHTML = data.products.map(p => `
+                            <div class="product-item">
+                                <strong>${p.name}</strong> - ${p.price} درهم
+                                <br>ID: ${p.id}
+                                <button onclick="testEditProduct(${p.id})">اختبار تعديل هذا المنتج</button>
+                            </div>
+                        `).join('');
+                    } else {
+                        productsList.innerHTML = '<div class="product-item">لا توجد منتجات</div>';
+                    }
+                } else {
+                    addResult('error', `❌ فشل جلب المنتجات: ${response.status} ${response.statusText}`);
+                }
+            } catch (error) {
+                addResult('error', '❌ خطأ في جلب المنتجات: ' + error.message);
+            }
+        }
+
+        async function testEditProductData() {
+            addResult('info', '📝 يرجى اختيار منتج من القائمة أعلاه لاختبار تعديله');
+        }
+
+        async function testEditProduct(productId) {
+            if (!productId) {
+                addResult('error', '❌ يرجى تمرير ID المنتج');
+                return;
+            }
+
+            try {
+                addResult('info', `🔍 جاري جلب بيانات المنتج ${productId}...`);
+                
+                const response = await fetch(`http://localhost:1993/product/${productId}/json`, {
+                    credentials: 'include'
+                });
+                
+                if (response.ok) {
+                    const product = await response.json();
+                    addResult('success', `✅ تم جلب بيانات المنتج: ${product.name}`);
+                    
+                    // محاكاة تعديل المنتج
+                    addResult('info', '🔧 محاكاة تعديل المنتج...');
+                    
+                    const formData = new FormData();
+                    formData.append('id', product.id);
+                    formData.append('name', product.name + ' (محدث)');
+                    formData.append('description', product.description || 'وصف محدث');
+                    formData.append('price', product.price);
+                    formData.append('discountPrice', product.discountPrice || '');
+                    formData.append('stock', product.stock);
+                    formData.append('category', product.category || '');
+                    formData.append('externalLink', product.externalLink || '');
+
+                    const editResponse = await fetch('http://localhost:1993/edit-product', {
+                        method: 'POST',
+                        headers: {
+                            'X-Requested-With': 'XMLHttpRequest'
+                        },
+                        credentials: 'include',
+                        body: formData
+                    });
+
+                    if (editResponse.ok) {
+                        const result = await editResponse.json();
+                        if (result.success) {
+                            addResult('success', '✅ تم تعديل المنتج بنجاح!');
+                            // إعادة جلب قائمة المنتجات المحدثة
+                            setTimeout(testProductAPI, 1000);
+                        } else {
+                            addResult('error', '❌ فشل تعديل المنتج: ' + result.message);
+                        }
+                    } else {
+                        addResult('error', `❌ خطأ من الخادم: ${editResponse.status} ${editResponse.statusText}`);
+                    }
+                } else {
+                    addResult('error', `❌ فشل جلب بيانات المنتج: ${response.status} ${response.statusText}`);
+                }
+            } catch (error) {
+                addResult('error', '❌ خطأ في تعديل المنتج: ' + error.message);
+            }
+        }
+
+        function simulateEditProduct() {
+            addResult('info', '⚠️ يرجى أولاً جلب قائمة المنتجات ثم اختيار منتج لتعديله');
+        }
+
+        function checkConsoleForErrors() {
+            addResult('info', '🔍 تحقق من console المتصفح للأخطاء (F12 -> Console)');
+            console.log('🧪 فحص console - إذا رأيت هذه الرسالة، فإن console يعمل بشكل صحيح');
+        }
+
+        // اختبار تلقائي عند تحميل الصفحة
+        window.onload = function() {
+            addResult('info', '🚀 بدء الاختبارات التلقائية...');
+            testProductAPI();
+        };
+
+        // مراقبة أخطاء JavaScript
+        window.addEventListener('error', function(e) {
+            addResult('error', `❌ JavaScript Error: ${e.message} في ${e.filename}:${e.lineno}`);
+        });
+
+        // مراقبة Promise rejections
+        window.addEventListener('unhandledrejection', function(e) {
+            addResult('error', `❌ Unhandled Promise Rejection: ${e.reason}`);
+        });
+    </script>
+</body>
+</html>

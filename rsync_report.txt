@@ -1,0 +1,7 @@
+Transfer starting: 17573 files
+./
+rsync_report.txt
+              0 nan%   00:00:00 (xfer#1, to-check=54/17573)
+
+sent 1383244 bytes  received 144 bytes  464988 bytes/sec
+total size is 106110318  speedup is 76.70
